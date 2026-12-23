@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+
+        let studentName ="Asfak";
+        // here the wworking day logic
+        let studentTotalWorkingDay = 100;
+        let holidays = 3;
+        let studentAttnac=90;
+
+        let presentDay =(studentTotalWorkingDay - holidays);
+
+        let attancePercentage = (studentAttnac/presentDay)*100;
+        // this is the assignmet logic
+        let assignment= 110;
+        let completion =100;
+
+        let assignmentPercentage = (completion/assignment)*100;
+
+        if(studentTotalWorkingDay >=100){
+        
+        if(attancePercentage>=90 && assignmentPercentage>=80){
+         console.log('================== Student Details ==================');
+          console.log(`Student Name : ${studentName}`);
+          console.log(`Student's Attanced Percentage : good!`);
+          console.log(`Student's Assignment Percentage : good!`)
+          console.log(`Student's Result : Excellent`);
+        }
+        else if(attancePercentage>=75){
+         console.log('================== Student Details ==================');
+          console.log(`Student Name : ${studentName}`);
+          console.log(`Student's Result : Eligible for Examination`);
+        }
+        else if(attancePercentage >= 60){
+         console.log('================== Student Details ==================');
+          console.log(`Student Name : ${studentName}`);
+          console.log(`Student's Result : Warning`);
+        }
+        else {
+        console.log('================== Student Details ==================');
+          console.log(`Student Name : ${studentName}`);
+          console.log(`Student's Result : Not Eligible!`);
+        }
+    }
+    
+
+    
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
