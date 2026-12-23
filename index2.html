@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+        <script>
+            console.log('============== task 2 ==============');
+
+            let age =20;
+            let studentName="Asfak";
+            let mathematics =100;
+            let english =100;
+            let science =100;
+            
+            let finalAeverageMarks = (mathematics + english+ science)/3;
+
+
+            if(age >=18){
+
+                if(mathematics >=60){
+                    if(english >= 50 && science >= 50){
+                        if(finalAeverageMarks>=80){
+                        console.log(`Student Name : ${studentName}`);
+                        console.log(`congratulation You're Eligible For the Scholarship!`);
+
+                        }
+                        else if(finalAeverageMarks >=65){
+                        console.log(`Student Name : ${studentName}`);
+                        console.log(`congratulation You're Eligible For Direct admission!`);
+                        }
+                        else if(finalAeverageMarks>=55){
+                            console.log(`Student Name : ${studentName}`);
+                        console.log(`You just Got the Normal admission!`);
+                        }
+                        else{
+                        console.log(`Student Name : ${studentName}`);
+                        console.log(`Sorry Your are Eligible For the Scholarship!`);
+                        console.log(`Why the Reason For We Rejected of you (Your Mark is not Enough)`);
+                        }
+                    }
+                    else{
+                        console.log(`Your English and Science Marks Are not Enough!`);
+                    }
+                }
+                else{
+                    console.log(`Your Mathematics Mark is not Enough!`);
+                }
+            }
+            else{
+                console.log(`Sorry you are not Allowed! Because Your Age is Below : 18`);
+            }
+
+
+
+
+
+
+
+
+
+
+
+        </script>
+
+
+
+    
+</body>
+</html>
